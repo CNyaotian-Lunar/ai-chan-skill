@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 娘绘图"
+  short_description: "用两组八人立绘保持角色特征，画少女感日系插画、Q 版贴纸和漫画"
+  default_prompt: "用 $ai-chan 画鲸娘给 Claude 娘展示刚烤好的鲸鱼饼干。"
