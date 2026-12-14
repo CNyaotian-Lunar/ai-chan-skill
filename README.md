@@ -31,13 +31,27 @@ Copy the entire [ai-chan](skills/ai-chan) folder into your host’s skill direct
 
 ## 来源与检查 / Provenance and checks
 
-非官方同人项目。初版合照由文字生成。第一组合照基于初版重绘，烘焙图采用第一组，封面与湖畔图采用两组合照。角色名仅用于识别。本项目未授予额外的再分发许可。开发检查可用 Node.js 运行。
+非官方同人项目。初版合照由文字生成。第一组合照基于初版重绘，烘焙图采用第一组，封面与湖畔图采用两组合照。角色名仅用于识别。开发检查可用 Node.js 运行。
 
-Unofficial fan project. The initial lineup was generated from text. The first lineup revises that image and informed the bakery scene. The cover and lakeside scene use both lineups. Names identify the characters. No additional redistribution license is granted. Node.js is optional for development checks.
+Unofficial fan project. The initial lineup was generated from text. The first lineup revises that image and informed the bakery scene. The cover and lakeside scene use both lineups. Names identify the characters. Node.js is optional for development checks.
 
 ```sh
 node tests/check.mjs
 ```
+
+## 许可与素材 / License and artwork
+
+本项目原创的 Skill 提示词、脚本和文档文字采用 [MIT 许可证](LICENSE)。分发副本或实质性部分时，请保留版权声明和许可声明。
+
+The [MIT License](LICENSE) covers the project's original Skill prompts, scripts and documentation text. Keep the copyright and permission notices in copies or substantial portions.
+
+**图片素材**　仓库中的 AI 生成图片（包括设定页、合照、封面和示例，即使嵌入文档）均不在 MIT 许可范围内。在维护者有权授权的范围内，你可以下载、保存并随 Skill 使用这些图片作为绘图参考。若要另行发布、打包分发（包括随项目副本分发）或将这些图片本身用于商业用途，请先取得相关权利人的许可，除非法律另有允许。这些条件仅针对仓库中的图片，不规定新生成作品的许可。
+
+**Artwork**　The MIT License excludes all AI-generated images in this repository, including character sheets, lineups, the cover and examples, even when embedded in documentation. To the extent the maintainer can grant permission, you may download, store and use these images as drawing references with the Skill. Obtain permission from the relevant rights holders before republishing, bundling (including with a copy of the project) or commercially using the images themselves, unless otherwise permitted by law. These terms cover the bundled images only and do not set the license for new outputs.
+
+**非官方同人项目**　各 AI 产品名称、商标和标识归各自权利人所有，仅用于识别。本项目与相关品牌无隶属关系，未获其赞助或背书，也不授予商标使用权。
+
+**Unofficial fan project**　AI product names, trademarks and logos belong to their respective owners and appear for identification only. This project is unaffiliated with the brands and is neither sponsored nor endorsed by them. No trademark rights are granted.
 
 ## 致谢 / Credits
 
