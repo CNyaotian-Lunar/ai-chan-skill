@@ -11,7 +11,13 @@ for (const img of [sheet,read("examples/bakery.png")]) assert.equal(img.toString
 console.log("Skill, invocation, reference digest and example signatures OK");
 const hashes = new Set();
 for (const id of ["gpt","deepseek","gemini","claude","llama","qwen","kimi","grok"]) {
-  for (const mode of ["adult","chibi"]) {
+  const modes = ["shod","adult","chibi"];
+  for (const doc of [skill,read("README.md","utf8")]) {
+    const row = doc.split(/\r?\n/).find(line => line.startsWith("|") && line.includes("assets/"+id+"-adult.png"));
+    assert.ok(row, id);
+    assert.deepEqual(row.match(/assets[/][a-z-]+[.]png/g), modes.map(mode => "assets/"+id+"-"+mode+".png"));
+  }
+  for (const mode of modes) {
     const file = "assets/"+id+"-"+mode+".png";
     assert.ok(skill.includes(file) && read("README.md","utf8").includes(root+file), file);
     const data = read(root+file);
@@ -20,8 +26,8 @@ for (const id of ["gpt","deepseek","gemini","claude","llama","qwen","kimi","grok
     hashes.add(createHash("sha256").update(data).digest("hex"));
   }
 }
-assert.equal(hashes.size,16);
-console.log("Sixteen distinct linked sheets verified");
+assert.equal(hashes.size,24);
+console.log("Twenty-four distinct linked sheets verified");
 const second = read(root+"assets/cast2.png");
 assert.equal(createHash("sha256").update(second).digest("hex"),"0bb45679c62a5732d43b989eddfe644594ca8be249cfd52345e1e947e546580a");
 for (const label of ["assets/cast2.png","羊驼娘","千问大小姐","月之暗面娘","xAI 娘","跨组"]) assert.ok(skill.includes(label), label);

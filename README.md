@@ -61,21 +61,21 @@ Designs draw on Chinese fan art, including work by 上善无形 and ZipZipPipe. 
 
 ## 设定页 / Character sheets
 
-每页含正面、背面和表情。成年版提供自然赤足造型，常规穿鞋造型见合照。Q 版设定页身形较长，出图目标约三头身，明确要求时可改为两头身。
+每页含正面、背面和表情。八位角色共 24 张设定页。默认使用常规穿鞋版，明确指定成年角色裸足时才选裸足版。Q 版保持穿鞋。Q 版设定页身形较长，出图目标约三头身，明确要求时可改为两头身。
 
-Each sheet shows front and back views plus expressions. Adult sheets show a barefoot variant. See the group lineup for standard footwear. The chibi sheets have longer bodies. Target roughly three heads for chibi output, or two on request.
+Each sheet shows front and back views plus expressions. There are 24 sheets for eight characters. Standard footwear is the default. Use the barefoot variant only on explicit request for an adult character. Chibi characters keep their shoes on. The chibi sheets have longer bodies. Target roughly three heads for chibi output, or two on request.
 
-|角色 / Character|成年版 / Adult|Q 版 / Chibi|
-|---|---|---|
-|GPT|[Adult](skills/ai-chan/assets/gpt-adult.png)|[Chibi](skills/ai-chan/assets/gpt-chibi.png)|
-|DeepSeek|[Adult](skills/ai-chan/assets/deepseek-adult.png)|[Chibi](skills/ai-chan/assets/deepseek-chibi.png)|
-|Gemini|[Adult](skills/ai-chan/assets/gemini-adult.png)|[Chibi](skills/ai-chan/assets/gemini-chibi.png)|
-|Claude|[Adult](skills/ai-chan/assets/claude-adult.png)|[Chibi](skills/ai-chan/assets/claude-chibi.png)|
-|Llama|[Adult](skills/ai-chan/assets/llama-adult.png)|[Chibi](skills/ai-chan/assets/llama-chibi.png)|
-|Qwen|[Adult](skills/ai-chan/assets/qwen-adult.png)|[Chibi](skills/ai-chan/assets/qwen-chibi.png)|
-|Kimi|[Adult](skills/ai-chan/assets/kimi-adult.png)|[Chibi](skills/ai-chan/assets/kimi-chibi.png)|
-|Grok|[Adult](skills/ai-chan/assets/grok-adult.png)|[Chibi](skills/ai-chan/assets/grok-chibi.png)|
+|角色 / Character|常规穿鞋 / Default|成年裸足 / Barefoot|Q 版 / Chibi|
+|---|---|---|---|
+|GPT|[穿鞋 / Shod](skills/ai-chan/assets/gpt-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/gpt-adult.png)|[Chibi](skills/ai-chan/assets/gpt-chibi.png)|
+|DeepSeek|[穿鞋 / Shod](skills/ai-chan/assets/deepseek-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/deepseek-adult.png)|[Chibi](skills/ai-chan/assets/deepseek-chibi.png)|
+|Gemini|[穿鞋 / Shod](skills/ai-chan/assets/gemini-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/gemini-adult.png)|[Chibi](skills/ai-chan/assets/gemini-chibi.png)|
+|Claude|[穿鞋 / Shod](skills/ai-chan/assets/claude-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/claude-adult.png)|[Chibi](skills/ai-chan/assets/claude-chibi.png)|
+|Llama|[穿鞋 / Shod](skills/ai-chan/assets/llama-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/llama-adult.png)|[Chibi](skills/ai-chan/assets/llama-chibi.png)|
+|Qwen|[穿鞋 / Shod](skills/ai-chan/assets/qwen-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/qwen-adult.png)|[Chibi](skills/ai-chan/assets/qwen-chibi.png)|
+|Kimi|[穿鞋 / Shod](skills/ai-chan/assets/kimi-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/kimi-adult.png)|[Chibi](skills/ai-chan/assets/kimi-chibi.png)|
+|Grok|[穿鞋 / Shod](skills/ai-chan/assets/grok-shod.png)|[裸足 / Barefoot](skills/ai-chan/assets/grok-adult.png)|[Chibi](skills/ai-chan/assets/grok-chibi.png)|
 
-每人只有一套基础造型。第二组合照参考第一组画风。十六张设定页各自只参考所属组的合照。
+每人只有一套基础造型。第二组合照参考第一组画风。原有的裸足和 Q 版设定页参考各自的分组合照。新增的八张穿鞋页同时参考同角色的裸足页和所属组的合照。
 
-Each character has one design. The second lineup uses the first for style. Each of the sixteen sheets uses only its own group lineup as an image reference.
+Each character has one design. The second lineup uses the first for style. The original barefoot and chibi sheets use their respective lineups. The eight new standard sheets use both the individual barefoot sheet and the corresponding lineup.

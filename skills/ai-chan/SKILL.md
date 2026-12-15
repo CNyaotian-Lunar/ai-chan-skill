@@ -27,18 +27,18 @@ description: 画 GPT 娘、DeepSeek 娘、Gemini 娘、Claude 娘、Llama 娘（
 
 按角色和比例只打开并传入所需页。每页左为正面、中为背面、右为表情，同一人只画一次，除非明确要多视图。单人优先独立页。多人按输入上限补充对应页，限一张时遵循上面的跨组规则。独立页缺失时回退合照。Q 版页身形偏长，仅取服饰、表情和身份特征，出图时放大头部、缩短躯干和四肢到约三头身，明确指定两头身时才压缩比例。
 
-|角色|成年常规比例（自然赤足参考）|Q 版（穿鞋）|
-|---|---|---|
-|GPT|assets/gpt-adult.png|assets/gpt-chibi.png|
-|DeepSeek|assets/deepseek-adult.png|assets/deepseek-chibi.png|
-|Gemini|assets/gemini-adult.png|assets/gemini-chibi.png|
-|Claude|assets/claude-adult.png|assets/claude-chibi.png|
-|Llama|assets/llama-adult.png|assets/llama-chibi.png|
-|Qwen|assets/qwen-adult.png|assets/qwen-chibi.png|
-|Kimi|assets/kimi-adult.png|assets/kimi-chibi.png|
-|Grok|assets/grok-adult.png|assets/grok-chibi.png|
+|角色|常规穿鞋 / Default|成年裸足 / Barefoot|Q 版（穿鞋）|
+|---|---|---|---|
+|GPT|assets/gpt-shod.png|assets/gpt-adult.png|assets/gpt-chibi.png|
+|DeepSeek|assets/deepseek-shod.png|assets/deepseek-adult.png|assets/deepseek-chibi.png|
+|Gemini|assets/gemini-shod.png|assets/gemini-adult.png|assets/gemini-chibi.png|
+|Claude|assets/claude-shod.png|assets/claude-adult.png|assets/claude-chibi.png|
+|Llama|assets/llama-shod.png|assets/llama-adult.png|assets/llama-chibi.png|
+|Qwen|assets/qwen-shod.png|assets/qwen-adult.png|assets/qwen-chibi.png|
+|Kimi|assets/kimi-shod.png|assets/kimi-adult.png|assets/kimi-chibi.png|
+|Grok|assets/grok-shod.png|assets/grok-adult.png|assets/grok-chibi.png|
 
-成年版可指定赤足，保持平视自然站姿。普通场景保留合照鞋袜，依次为银靴、条纹袜黑鞋、紫靴、白袜黑鞋、羊驼绒拖鞋、蓝绣花鞋、藏蓝鞋、黑系带靴。Q 版保持穿鞋。不要因参考页改变背景、人数或剧情。
+新图逐人选页。默认穿鞋，选 -shod.png。只有明确要求成年角色裸足或赤足时才选 -adult.png。Q 版只选 -chibi.png。续图保留上次选择，指定换装时按新要求。每人只传一种独立页，缺页回退合照并用文字指定鞋袜。常规鞋袜，依次为银靴、条纹袜黑鞋、紫靴、白袜黑鞋、羊驼绒拖鞋、蓝绣花鞋、藏蓝鞋、黑系带靴。Q 版保持穿鞋。不要因参考页改变背景、人数或剧情。
 
 ## 作画
 
@@ -65,7 +65,7 @@ Use the fan and flute when appropriate. Preserve hair, eyes, accessories and spe
 
 Use the linked paths in the table above. Prefer the matching solo sheet for one character. Each sheet shows one person from the front and back with two expressions. Draw each once unless multiple views are requested. Supplement group images with individual sheets as capacity permits. Fall back to the lineup for missing sheets. Shorten the longer chibi reference bodies for the requested proportions.
 
-Adult sheets show barefoot standing variants. Restore normal footwear for everyday scenes and keep chibi characters shod. In order, use silver boots, striped socks with black shoes, purple boots, white socks with black shoes, llama slippers, embroidered blue shoes, navy shoes and black lace-up boots.
+For each character, default to -shod.png. Use -adult.png only for explicitly requested barefoot adults. For chibi use -chibi.png only, with shoes. Keep the previous selection for continuations unless a change is requested. Use at most one solo sheet per character. If missing, use the lineup and specify footwear in words. In order, use silver boots, striped socks with black shoes, purple boots, white socks with black shoes, llama slippers, embroidered blue shoes, navy shoes and black lace-up boots.
 
 For prompt-only requests return the prompt. Otherwise inspect and attach the relevant images using the host image tool. Do not connect to external services independently. If references are unavailable, explain and use descriptions. If drawing is unavailable, provide a complete prompt.
 
